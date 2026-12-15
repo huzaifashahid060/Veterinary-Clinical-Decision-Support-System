@@ -1,0 +1,74 @@
+[
+  {
+    "id": "case_001",
+    "description": "Parrot straining and sitting on cage floor",
+    "category": "Bird",
+    "symptoms": ["egg_binding", "lethargy"],
+    "expected_top_condition": "avian_egg_binding",
+    "expected_urgency": "Emergency"
+  },
+  {
+    "id": "case_002",
+    "description": "Dog with hot body and not eating",
+    "category": "Dog",
+    "symptoms": ["fever", "not_eating", "lethargy"],
+    "expected_top_condition": "canine_fever_infection",
+    "expected_urgency": "Urgent"
+  },
+  {
+    "id": "case_003",
+    "description": "Cat not eating and hiding",
+    "category": "Cat",
+    "symptoms": ["not_eating", "lethargy"],
+    "expected_top_condition": "feline_anorexia",
+    "expected_urgency": "Urgent"
+  },
+  {
+    "id": "case_004",
+    "description": "Male cat straining in litter box",
+    "category": "Cat",
+    "symptoms": ["urinary_straining"],
+    "expected_top_condition": "feline_urinary_blockage",
+    "expected_urgency": "Emergency"
+  },
+  {
+    "id": "case_005",
+    "description": "Bird fluffed up and not feeding",
+    "category": "Bird",
+    "symptoms": ["not_feeding", "fluffed_up", "lethargy"],
+    "expected_top_condition": "avian_illness_general",
+    "expected_urgency": "Urgent"
+  },
+  {
+    "id": "case_006",
+    "description": "Rabbit not eating and no droppings",
+    "category": "Rabbit",
+    "symptoms": ["not_eating", "no_droppings", "lethargy"],
+    "expected_top_condition": "rabbit_gi_stasis",
+    "expected_urgency": "Emergency"
+  },
+  {
+    "id": "case_007",
+    "description": "Guinea pig not eating and drooling",
+    "category": "Guinea Pig",
+    "symptoms": ["not_eating", "drooling"],
+    "expected_top_condition": "gp_dental",
+    "expected_urgency": "Urgent"
+  },
+  {
+    "id": "case_008",
+    "description": "Hamster with wet tail",
+    "category": "Hamster",
+    "symptoms": ["diarrhea", "wet_tail_area", "lethargy"],
+    "expected_top_condition": "hamster_wet_tail",
+    "expected_urgency": "Emergency"
+  },
+  {
+    "id": "case_009",
+    "description": "Dog with bloated abdomen",
+    "category": "Dog",
+    "symptoms": ["bloating", "vomiting"],
+    "expected_top_condition": "canine_bloat",
+    "expected_urgency": "Emergency"
+  }
+]
